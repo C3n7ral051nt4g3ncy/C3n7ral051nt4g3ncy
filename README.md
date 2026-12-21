@@ -209,6 +209,12 @@
 
 - 👨‍💻 Creator of various OSINT tools.
 - 🌐 Creator and admin of the [Les Blaireaux des Légendes website](https://lesblaireauxdeslegendes.fr).
+- 🐘 [Masto](https://github.com/C3n7ral051nt4g3ncy/Masto) — Mastodon OSINT tool
+- 🔗 [Masto Maltego Transform](https://github.com/C3n7ral051nt4g3ncy/Masto_Maltego_Transform) — Masto as a Maltego transform
+- 🦅 [HandleHawk](https://github.com/C3n7ral051nt4g3ncy/HandleHawk) — username/handle OSINT tool
+- 🔎 [WhatsMyName-Python](https://github.com/C3n7ral051nt4g3ncy/WhatsMyName-Python) — Python version of WhatsMyName
+- 🌍 [WebOSINT](https://github.com/C3n7ral051nt4g3ncy/webosint) — domain OSINT tool
+- 🛡️ Founder and admin of SUPR (French Close Protection forum)
 
 ---
 
