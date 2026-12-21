@@ -77,7 +77,7 @@
 <br><br>
 <img width="19" src="https://github.com/user-attachments/assets/65532c9d-d566-47a7-acbd-318289e3a1f0"/> &nbsp;<b><a href="https://c3n7ral051nt4g3ncy.github.io/index.html">c3n7ral051nt4g3ncy.github.io</a></b> &nbsp;—&nbsp;Site</b><br>
 <img width="19" src="https://github.com/user-attachments/assets/ba02d6a6-78b2-4ad9-b818-18d01789942a"/> &nbsp;<b><a href="https://osint.industries">OSINT Industries</a></b> &nbsp;—&nbsp; Lead OSINT Trainer</b><br>
-<img width="19" src="https://github.com/user-attachments/assets/f546336f-a8b7-4ccd-992c-3e44bfe21c05"/> &nbsp;<b><a href="https://lesblaireauxdeslegendes.fr">Les Blaireaux des Légendes</a></b> &nbsp;—&nbsp;Les Blaireaux des Légendes (Legendary Badgers) CTF Team Co-Founder</b><br>
+<img width="19" src="https://github.com/user-attachments/assets/f546336f-a8b7-4ccd-992c-3e44bfe21c05"/> &nbsp;<b><a href="https://lesblaireauxdeslegendes.fr">Les Blaireaux des Légendes</a></b> &nbsp;—&nbsp;Les Blaireaux des Légendes (Legendary Badgers) CTF Team Co-Founder · Creator & Admin of <a href="https://lesblaireauxdeslegendes.fr">lesblaireauxdeslegendes.fr</a></b><br>
 <img width="19" src="https://github.com/user-attachments/assets/99f6a882-7a54-4559-83d9-bf0f4b150239"/> &nbsp;<b><a href="https://github.com/Les-Blaireaux-des-Legendes">Les Blaireaux des Légendes</a></b> &nbsp;—&nbsp;The Legendary Badgers GitHub Page</b><br>
 <img width="19" src="https://github.com/user-attachments/assets/f2afc428-73f2-495a-9345-a22363f45b0f"/> &nbsp;<b><a href="https://deepthreats.fr">French Army OSINT CTF - Deep Threats</a></b> &nbsp;—&nbsp; 2026 Winner</b><br>
 <img width="16" src="https://user-images.githubusercontent.com/104733166/219610687-0da86d7d-dcd7-451e-8ac7-f4f484092dea.png"/> &nbsp;<b><a href="https://www.tracelabs.org">Trace Labs</a></b> &nbsp;—&nbsp; 3x Gold Badge · 3x Silver · 1x Bronze<br>
@@ -208,6 +208,7 @@
 ### 03 / TOOLS & SOFTWARE
 
 - 👨‍💻 Creator of various OSINT tools.
+- 🌐 Creator and admin of the [Les Blaireaux des Légendes website](https://lesblaireauxdeslegendes.fr).
 
 ---
 
@@ -852,6 +853,8 @@ Practical guides and resources to help OSINT practitioners improve their workflo
       
 *`The media articles below have been archived, if one isn't accessible, grab the link and put it through The Internet Archive (WayBack Machine)` 
      
+- <a href="https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm">ZDNET : Pourquoi le coup de filet contre BrixHub ne résout pas le problème posé par le fléau des look-up 🇫🇷</a>
+
 - <a href="https://www.wired.com/story/facial-recognition-identify-russian-soldiers"> WIRED: Online Sleuths Are Using Face Recognition to ID Russian Soldiers 🇺🇸</a>
       
 - <a href="https://www.washingtonexaminer.com/news/identities-of-russian-soldiers-revealed-through-facial-recognition-technology"> Washington Examiner Article 🇺🇸</a>
